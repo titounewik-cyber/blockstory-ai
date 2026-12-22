@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="BLOCKSTORY AI — studio de création de vidéos Roblox cinématiques.">
+  <title>BLOCKSTORY AI — Studio créatif</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="BLOCKSTORY AI, accueil">
+      <span class="brand-mark">▣</span><span>BLOCKSTORY<span class="accent"> AI</span></span>
+    </a>
+    <nav class="desktop-nav">
+      <a href="#features" data-fr="Fonctionnalités" data-en="Features">Fonctionnalités</a>
+      <a href="#how" data-fr="Comment ça marche" data-en="How it works">Comment ça marche</a>
+    </nav>
+    <div class="top-actions">
+      <button class="lang" id="langBtn" type="button">FR / EN</button>
+      <button class="btn btn-small btn-ghost" id="loginBtn" type="button" data-fr="Connexion" data-en="Log in">Connexion</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span><span data-fr="STUDIO DE CRÉATION VIDÉO IA" data-en="AI VIDEO CREATION STUDIO">STUDIO DE CRÉATION VIDÉO IA</span></div>
+        <h1 data-fr="Tes histoires.<br><span class='gradient'>En version cinématique.</span>" data-en="Your stories.<br><span class='gradient'>Made cinematic.</span>">Tes histoires.<br><span class="gradient">En version cinématique.</span></h1>
+        <p data-fr="Imagine une histoire Roblox. BLOCKSTORY AI t'aide à la transformer en un projet vidéo, scène après scène." data-en="Imagine a Roblox story. BLOCKSTORY AI helps turn it into a video project, scene by scene.">Imagine une histoire Roblox. BLOCKSTORY AI t'aide à la transformer en un projet vidéo, scène après scène.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#creator" data-fr="Créer mon histoire" data-en="Create my story">Créer mon histoire <span>↗</span></a>
+          <a class="btn btn-ghost" href="#how" data-fr="Découvrir le concept" data-en="Explore the concept">Découvrir le concept</a>
+        </div>
+        <div class="micro-proof"><span class="mini-avatars">● ● ●</span><span data-fr="Un studio créatif en construction" data-en="A creative studio in the making">Un studio créatif en construction</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration abstraite de personnages cubiques">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="scene-tag">BLOCKSTORY / SCENE 001</div>
+        <div class="block-character char-back"><i></i><b></b><em></em></div>
+        <div class="block-character char-front"><i></i><b></b><em></em></div>
+        <div class="floating-card"><span class="tiny-dot"></span> CINEMATIC MODE <strong>ON</strong></div>
+        <div class="art-caption">CREATE · DIRECT · STORYTELL</div>
+      </div>
+    </section>
+
+    <section class="section creator-section" id="creator">
+      <div class="section-heading">
+        <div><div class="eyebrow">01 / YOUR IDEA</div><h2 data-fr="Tout commence par une histoire." data-en="Every story starts with an idea.">Tout commence par une histoire.</h2></div>
+        <p data-fr="Décris ton idée. Le prototype prépare un brief que nous pourrons ensuite transformer en véritable scénario." data-en="Describe your idea. This prototype prepares a brief that can later become a full script.">Décris ton idée. Le prototype prépare un brief que nous pourrons ensuite transformer en véritable scénario.</p>
+      </div>
+      <div class="creator-card">
+        <label for="story" data-fr="TON IDÉE DE VIDÉO" data-en="YOUR VIDEO IDEA">TON IDÉE DE VIDÉO</label>
+        <textarea id="story" rows="4" placeholder="Ex. : Un joueur débutant rejoint un serveur et découvre un secret..." data-fr-placeholder="Ex. : Un joueur débutant rejoint un serveur et découvre un secret..." data-en-placeholder="Example: A beginner joins a server and discovers a secret..."></textarea>
+        <div class="creator-controls">
+          <label class="duration-label"><span data-fr="DURÉE SOUHAITÉE" data-en="TARGET DURATION">DURÉE SOUHAITÉE</span>
+            <select id="duration"><option>30 secondes</option><option selected>60 secondes</option><option>90 secondes</option></select>
+          </label>
+          <button class="btn btn-primary" id="prepareBtn" type="button" data-fr="Préparer le projet" data-en="Prepare project">Préparer le projet <span>✦</span></button>
+        </div>
+        <div class="result" id="result" aria-live="polite" hidden></div>
+        <p class="disclaimer" data-fr="Prototype : ce formulaire prépare un brief localement. Il ne génère pas encore de vidéo et ne sauvegarde aucune donnée." data-en="Prototype: this form prepares a brief locally. It does not generate a video or save data yet.">Prototype : ce formulaire prépare un brief localement. Il ne génère pas encore de vidéo et ne sauvegarde aucune donnée.</p>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="section-heading"><div><div class="eyebrow">02 / THE TOOLKIT</div><h2 data-fr="De l'idée à la scène." data-en="From idea to scene.">De l'idée à la scène.</h2></div><p data-fr="Les briques que nous voulons réunir dans BLOCKSTORY AI." data-en="The building blocks we plan to bring together in BLOCKSTORY AI.">Les briques que nous voulons réunir dans BLOCKSTORY AI.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><div class="feature-icon">✎</div><span class="feature-number">01</span><h3 data-fr="Scénario intelligent" data-en="Smart scripting">Scénario intelligent</h3><p data-fr="Transformer une idée courte en histoire structurée avec accroche, scènes et conclusion." data-en="Turn a short idea into a structured story with a hook, scenes and an ending.">Transformer une idée courte en histoire structurée avec accroche, scènes et conclusion.</p></article>
+        <article class="feature"><div class="feature-icon">◇</div><span class="feature-number">02</span><h3 data-fr="Univers cohérent" data-en="Consistent world">Univers cohérent</h3><p data-fr="Préparer des personnages et décors cubiques qui gardent une direction artistique commune." data-en="Plan block-style characters and environments with a consistent art direction.">Préparer des personnages et décors cubiques qui gardent une direction artistique commune.</p></article>
+        <article class="feature"><div class="feature-icon">▶</div><span class="feature-number">03</span><h3 data-fr="Mise en scène" data-en="Cinematic direction">Mise en scène</h3><p data-fr="Définir les cadrages, mouvements de caméra, dialogues et ambiances sonores." data-en="Plan camera framing, movement, dialogue and sound atmosphere.">Définir les cadrages, mouvements de caméra, dialogues et ambiances sonores.</p></article>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how">
+      <div class="eyebrow">03 / SIMPLE WORKFLOW</div><h2 data-fr="Trois étapes pour raconter." data-en="Three steps to tell your story.">Trois étapes pour raconter.</h2>
+      <div class="steps"><div><span>01</span><h3 data-fr="Décris" data-en="Describe">Décris</h3><p data-fr="Raconte ton idée avec tes mots." data-en="Tell us your idea in your own words.">Raconte ton idée avec tes mots.</p></div><div><span>02</span><h3 data-fr="Construis" data-en="Build">Construis</h3><p data-fr="Organise le scénario et les scènes." data-en="Structure the script and scenes.">Organise le scénario et les scènes.</p></div><div><span>03</span><h3 data-fr="Produis" data-en="Produce">Produis</h3><p data-fr="Connecte les outils vidéo pour finaliser le film." data-en="Connect video tools to finish the film.">Connecte les outils vidéo pour finaliser le film.</p></div></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">▣</span> BLOCKSTORY<span class="accent"> AI</span></a><span data-fr="Projet indépendant en développement. Non affilié à Roblox Corporation." data-en="Independent project in development. Not affiliated with Roblox Corporation.">Projet indépendant en développement. Non affilié à Roblox Corporation.</span></footer>
+
+  <dialog id="loginDialog">
+    <form method="dialog" class="dialog-inner">
+      <button class="close" aria-label="Fermer">×</button>
+      <div class="brand-mark dialog-mark">▣</div><div class="eyebrow">BLOCKSTORY ACCOUNT</div>
+      <h2 data-fr="Espace membre" data-en="Member area">Espace membre</h2>
+      <p data-fr="La connexion sera ajoutée dans une prochaine version. Aucun compte n'est créé dans cette maquette." data-en="Sign-in will be added in a future version. This prototype does not create accounts.">La connexion sera ajoutée dans une prochaine version. Aucun compte n'est créé dans cette maquette.</p>
+      <button class="btn btn-primary" data-fr="Compris" data-en="Got it">Compris</button>
+    </form>
+  </dialog>
+  <script src="script.js"></script>
+</body>
+</html>
