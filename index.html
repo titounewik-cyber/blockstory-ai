@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090b12">
+  <meta name="description" content="BLOCKSTORY AI — crée des histoires Roblox cinématiques.">
+  <title>BLOCKSTORY AI — Story Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="BLOCKSTORY AI accueil"><span class="brand-mark">B</span><span>BLOCKSTORY <b>AI</b></span></a>
+    <nav class="top-actions">
+      <button class="text-button" id="languageToggle" type="button" aria-label="Changer de langue">EN</button>
+      <button class="outline-button" id="saveProjectBtn" type="button" data-i18n="save">Sauvegarder</button>
+    </nav>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span><span data-i18n="eyebrow">ROBLOX STORY CREATION STUDIO</span></div>
+      <h1>YOUR STORY.<br><span>YOUR UNIVERSE.</span></h1>
+      <p data-i18n="heroText">Transforme une idée en scénario Roblox cinématique, scène après scène.</p>
+    </section>
+
+    <section class="workspace">
+      <aside class="panel controls-panel">
+        <div class="panel-heading">
+          <div><span class="section-kicker" data-i18n="workspace">WORKSPACE</span><h2 data-i18n="createTitle">Créer une histoire</h2></div>
+          <span class="version-tag">STUDIO 1.0</span>
+        </div>
+
+        <div class="mode-switch" role="group" aria-label="Mode de création">
+          <button class="mode-button active" id="directMode" type="button" aria-pressed="true" data-i18n="direct">Mode direct</button>
+          <button class="mode-button" id="guidedMode" type="button" aria-pressed="false" data-i18n="guided">Mode guidé</button>
+        </div>
+
+        <form id="storyForm">
+          <div class="field">
+            <label for="story" data-i18n="ideaLabel">Ton idée d'histoire</label>
+            <textarea id="story" rows="5" maxlength="1600" placeholder="Ex : Dans une ville Roblox abandonnée, un joueur découvre que les habitants ont disparu..." required></textarea>
+            <div class="field-foot"><span data-i18n="ideaHelp">Décris le point de départ de ton histoire.</span><span id="charCount">0 / 1600</span></div>
+          </div>
+
+          <div id="guidedQuestions" class="guided-fields" hidden>
+            <div class="field">
+              <label for="heroName" data-i18n="heroLabel">Nom du héros</label>
+              <input id="heroName" type="text" maxlength="40" placeholder="Ex : Alex">
+            </div>
+            <div class="field">
+              <label for="storyMood" data-i18n="moodLabel">Ambiance</label>
+              <select id="storyMood">
+                <option value="mystery" data-i18n="mystery">Mystère / suspense</option>
+                <option value="adventure" data-i18n="adventure">Aventure</option>
+                <option value="comedy" data-i18n="comedy">Comédie</option>
+                <option value="action" data-i18n="action">Action</option>
+                <option value="drama" data-i18n="drama">Drame</option>
+                <option value="fantasy" data-i18n="fantasy">Fantastique</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="storyEnding" data-i18n="endingLabel">Type de fin</label>
+              <select id="storyEnding">
+                <option value="twist" data-i18n="twist">Retournement de situation</option>
+                <option value="happy" data-i18n="happy">Positive</option>
+                <option value="open" data-i18n="open">Ouverte / mystérieuse</option>
+                <option value="sad" data-i18n="sad">Émotionnelle</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="two-fields">
+            <div class="field">
+              <label for="genre" data-i18n="genreLabel">Genre</label>
+              <select id="genre">
+                <option value="mystery" data-i18n="mystery">Mystère</option>
+                <option value="adventure" data-i18n="adventure">Aventure</option>
+                <option value="action" data-i18n="action">Action</option>
+                <option value="comedy" data-i18n="comedy">Comédie</option>
+                <option value="fantasy" data-i18n="fantasy">Fantastique</option>
+                <option value="drama" data-i18n="drama">Drame</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="duration" data-i18n="durationLabel">Durée estimée</label>
+              <select id="duration">
+                <option value="short" data-i18n="short">1–2 minutes</option>
+                <option value="medium" selected data-i18n="medium">3–5 minutes</option>
+                <option value="long" data-i18n="long">6–10 minutes</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="character-section">
+            <div class="subheading"><div><span class="section-kicker" data-i18n="cast">CASTING</span><h3 data-i18n="characters">Personnages</h3></div><span class="counter" id="characterCount">0</span></div>
+            <div class="character-fields">
+              <input id="characterName" type="text" maxlength="40" data-placeholder="characterNamePlaceholder" placeholder="Nom du personnage">
+              <select id="characterRole" aria-label="Rôle du personnage">
+                <option value="hero" data-i18n="hero">Héros</option>
+                <option value="ally" data-i18n="ally">Allié</option>
+                <option value="rival" data-i18n="rival">Rival</option>
+                <option value="antagonist" data-i18n="antagonist">Antagoniste</option>
+                <option value="other" data-i18n="other">Autre</option>
+              </select>
+              <input id="characterPersonality" type="text" maxlength="100" data-placeholder="personalityPlaceholder" placeholder="Personnalité (facultatif)">
+              <button class="outline-button add-button" id="addCharacter" type="button" data-i18n="add">+ Ajouter</button>
+            </div>
+            <ul id="characterList" class="character-list" aria-live="polite"></ul>
+          </div>
+
+          <button class="primary-button" id="prepareBtn" type="submit"><span data-i18n="generate">Générer mon scénario</span><span aria-hidden="true">↗</span></button>
+          <p class="privacy-note" data-i18n="localNote">Génération locale de démonstration — aucune clé API requise.</p>
+        </form>
+      </aside>
+
+      <section class="panel result-panel" aria-live="polite">
+        <div class="result-top">
+          <div><span class="section-kicker" data-i18n="studioOutput">STUDIO OUTPUT</span><h2 data-i18n="scenario">Ton scénario</h2></div>
+          <div class="result-actions">
+            <button class="icon-button" id="copyBtn" type="button" disabled title="Copier" aria-label="Copier le scénario">▣</button>
+            <button class="icon-button" id="downloadBtn" type="button" disabled title="Télécharger" aria-label="Télécharger le scénario">↓</button>
+          </div>
+        </div>
+        <div id="emptyState" class="empty-state">
+          <div class="empty-icon">✦</div>
+          <h3 data-i18n="emptyTitle">Ton prochain univers commence ici.</h3>
+          <p data-i18n="emptyText">Renseigne ton idée puis lance la création pour obtenir un scénario structuré.</p>
+          <div class="empty-lines"><i></i><i></i><i></i></div>
+        </div>
+        <article id="result" class="story-result" hidden></article>
+        <div id="statusMessage" class="status-message" role="status"></div>
+      </section>
+    </section>
+
+    <section class="feature-strip">
+      <div><span>01</span><b data-i18n="featureOne">Univers Roblox</b><small data-i18n="featureOneText">Pensé pour tes histoires</small></div>
+      <div><span>02</span><b data-i18n="featureTwo">Scènes cinématiques</b><small data-i18n="featureTwoText">Caméra, ambiance et dialogues</small></div>
+      <div><span>03</span><b data-i18n="featureThree">Ton casting</b><small data-i18n="featureThreeText">Des personnages personnalisés</small></div>
+    </section>
+    <footer><span>BLOCKSTORY AI © 2026</span><span data-i18n="footerNote">Création de scénarios — version navigateur</span></footer>
+  </main>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
